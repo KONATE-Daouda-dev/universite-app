@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Departements</h2>
+{% for d in departments %}
+<h3>{{ d[0] }}</h3>
+<p>{{ d[1] }}</p>
+{% endfor %}
+{% endblock %}

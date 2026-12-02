@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<p>Bienvenue a l'UMBB.</p>
+<h2>Annonces recentes</h2>
+{% for a in news %}
+<h3>{{ a[1] }}</h3>
+<p>{{ a[2] }}</p>
+{% endfor %}
+{% endblock %}
