@@ -8,5 +8,5 @@ h2 { color: #1f4e79; }
 .carte { background: white; padding: 10px 15px; margin-bottom: 12px; border-radius: 5px; }
 .carte h3 { margin: 0 0 5px 0; }
 input { padding: 6px; margin: 3px; }
-button { padding: 6px 12px; background: #1f4e79; color: white; border: none; cursor: pointer; }
+button { padding: 6px 12px; background: #1f4e79; color: red; border: none; cursor: pointer; }
 footer { text-align: center; padding: 15px; color: #666; font-size: 14px; }
